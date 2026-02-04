@@ -1,0 +1,21 @@
+
+  • THESAURUS        ────────▶    • DIGITAL REPOSITORY   ◀────────    • KNOWLEDGE COMMONS
+  • (TemaTres)                    • (InvenioRDM)                      • (Wordpress/CBOX)
+  • SUBJECT TERMS                 • PRESERVATION & ACCESS             • COMMUNITY OF PRACTICE
+  • Philosophy                    • OER Files + Metadata              • Groups (Affinity/Projects)
+  • Learning Theory               • DOI Minting                       • Discussion Forums
+  • Methodology                   • Version Control                   • Practitioner Research Portfolios
+  • Curriculum                    • OAI-PMH Export                    • Collaborative Authoring
+  • Global Initiatives            • DataCite Metadata                 • Member Profiles
+
+         │                                  │                                 │
+         │                                  │                                 │
+         └──────────────────────────────────┼─────────────────────────────────┘
+                                            │
+                                            ▼
+                                  ┌─────────────────────┐
+                                  │   Public Website:   |
+                                  │   Browse, Discover, |
+                                  |     Participate     │
+                                  └─────────────────────┘
+
